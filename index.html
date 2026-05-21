@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>webdevelopment using js</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        
+        body {
+            /* Unique: Soft green gradient background */
+            background: linear-gradient(135deg, #d4f1d4, #e8f5e9);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            flex-direction:column;
+
+        }
+        
+        /* Enhanced form: Glassmorphism + 3D shadow */
+        form {
+            width: 340px;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 25px;
+            padding: 35px 30px;
+            box-shadow: 
+                0 20px 60px rgba(76, 175, 80, 0.15),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6); /* Inner glow */
+        }
+         h2 {
+            text-align: center;
+            color: #2e7d32;
+            font-size: 24px;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+        
+        /* Enhanced label: Icon + floating effect */
+        label {
+            display: block;
+            color: #388e3c;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            margin-left: 3px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        /* Enhanced input: 3D inset + focus animation */
+        input {
+            width: 100%;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.6);
+            border: 2px solid transparent;
+            border-radius: 14px;
+            padding: 0 15px;
+            margin-bottom: 18px;
+            font-size: 15px;
+             outline: none;
+            transition: 0.3s;
+            box-shadow: inset 3px 3px 6px rgba(0,0,0,0.05);
+        }
+        
+        input:focus {
+            background: white;
+            border-color: #4CAF50;
+            box-shadow: 
+                0 0 0 4px rgba(76, 175, 80, 0.1),
+                inset 0 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        /* Enhanced button: Gradient + 3D press effect */
+        button {
+            width: 100%;
+            height: 48px;
+            margin-top: 15px;
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            color: white;
+            border: none;
+            border-radius: 14px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 8px 20px rgba(76, 175, 80, 0.35);
+        }
+        
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(76, 175, 80, 0.45);
+        }
+         button:active {
+            transform: translateY(1px);
+            box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+        }
+        h1{
+            font-size: 32px;
+            color: #1a3a2a;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+      
+        
+    </style>
+</head>
+<body>
+
+    <h1> Simple Maths Calculator</h1>
+    <script >
+         alert('Welcome to JavaScript')
+         prompt('will you satisfield')
+        
+        console.log('welcome enrty')
+        document.getElementById('t1').innerHTML ="I am learnimg js"
+    </script>
+    
+    <form>
+       <label>First name</label>
+       <input type="text" id="t1">
+       <label>second name</label>
+       <input type="text" id="t2">
+       <br>
+       <label>Result</label>
+       <input type="text" id="t3">
+          
+    
+       <button type="button" onclick="addition()">+</button>
+       <button type="button" onclick="subtraction()">-</button>
+        <button type="button" onclick="mult()">*</button>   
+       <button type="button" onclick="div()">/</button>
+       <button  type="reset" onclick="reset()">x</button>
+
+
+    </form>
+      
+    <script src="index.js"></script>
+</body>
+</html>
+
